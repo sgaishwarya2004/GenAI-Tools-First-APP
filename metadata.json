@@ -1,0 +1,7 @@
+{
+  "name": "AI Tutor",
+  "description": "A high-performance, interactive AI-powered tutoring platform designed to personalize the learning journey for students of all ages.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
